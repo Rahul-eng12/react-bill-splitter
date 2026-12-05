@@ -1,3 +1,4 @@
+import React  from 'react";
 import { useState } from "react";
 import BillInput from "./BillInput";
 import TipSelector from "./TipSelector";
